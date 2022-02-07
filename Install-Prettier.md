@@ -11,7 +11,7 @@ Après l'installation, il faut configurer prettier sinon le formattage n'est pas
 
 * Inscrire le chemin vers le fichier de configuration de prettirt :
 ![](https://github.com/Samantha-Umugwaneza/interior-design/blob/main/wiki_images/prettier_path.png)
-  Pour moi, le chemin vers le fichier de configuration est C:\Users\xxx\ProjetEcole\interior-exercice\interior-design\vscode-settings\.prettierrc
+  Pour moi, le chemin vers le fichier de configuration est C:\Users\xxx\ProjetEcole\interior-exercice\interior-design\vscode-settings\\.prettierrc
   
 * Dans le fichier .prettierrc, copier ce code :
 ```json
